@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Посмотри в окно</title>
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/preloader.css" />
+    <link rel="stylesheet" href="./styles/error.css" />
+  <script type="text/javascript" src="/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=XPmtq5hqJ72E5vBd0SQE4Ss0MNuPaXooSsESbiggoC2pgOQBQEon3N-DtZhZl10WorNIW6PVN7DwCr8a8dzRXUVRxtU2erBLSni9AxtHmQskjmhnBe94pqinYYA0iFqsh8oSPQMsTDfyPyxxQKvriwPmT8TPvQesnhvhLh4unpRCwh_gIuk4sQKLDGUYPijHoyX0Uzgt9gR451iB0BCO3akgsyBgd5xpK2geKXrW64cioLMGsuSm5j_4h6Go7Ob1XR9UR4AND1mxmYzIcqO_mW6-XIcHTMfG7eVI3NsXKue3So-Bssu2w5r5T9E0BaHJ9jrTMEza6vkIsbi1DY-1tHCZnSBRBrVwhe0FH_KdQ4SiR4_mEVX3hZLqNp29BgCDu7NIUT5GHxpOxZhuB6ILcIeU38yRrEsf98IzANnBEinQ2P0K1yxhk6Ru_Q4sN6x7gDEp9zWd4PgvKSr0WTlCeJEOLCNtJltJc6SUSCRtpGYBhiyrHvaCP12l2PKlnmB8RQcWs2Nefg7XEoBPfq2EWw_fSxuI0UocAv0GJTkmJpeIdvCtOvpNt1J1dIptKjHPYl_RZdaJNGxzEB6D3-QY1GbGkFyfquYMuOW8Z7dlMu-3vBySJSHJ35StufF22gOUD-Jvd1IK0jBoMaB770qjqh51drXuUn-4FDEOYFfBvnAIVnbRWgNHAPvdNyV0boJZwr2wJLlDkqghr51BX3ln9Sr_lSRqkOC32VKRy5jUNdgVfRo2rs-Y5e4p0htD9Ncj_Og-YCL7K_Er6gvxD7T7fYGti2f5MPysatWOnUNHpa-CKkiA5eZ_I94iA9DzbE1d51RmwIG1g07Ea-i2HDYFvTxqmqXc_9rc-w_stWSLAyV9_etLUt037QA3lg5fzrXsUuLjwv5vPcf_axYjQnOHenAU9pap4o4TyY3MZ2F_7aFIMszcQ8pdKReAs9eoN66g2RFENHzOgFpUZ6p0g_b00_05O69LcrcpHKsi9fIcmjaoJHSVAVgwsFG0AtMZu3NiY329ys67mH1AO3ftF88cPIiYc9yl-WCXvjbdtLJ7jLa8x0uJ1qT2DWWBKXpPOIRqDb3F--SwfC_ZiJbyg39fRH2_ubtBnt7BBhCAU_lRDf0sCulz0uRwsjjnDnNpZp9Z0RSbiC0h9aD6jBYoa2c-rRgb-q3y_bsHY3lkjW443WLP9r4NiTh5E3L6bILkniFU7ONGH0CSr3FoSwXYJfPKAkQ7OW-eanFvICx8SShoMs_5-cY9yYDfcrZ32htAEDkznKyaR2FPCTmvfqeBXLy7WvYOy1v4JQSC4FJoAyMmEz6KgaeE_oTiTnlT6zCautwycDPSQQMhw47nCn-JcdeQtrcJT_bE0IIFb6BnhN1UAjcbx2lgxETz5hJpcpWjcbMyPKg51B1eVurr2qonjYi6wUEAdF6bF7TcXsm2MCHYvqdyTIm93TqCkSJw5GoPBuTqERT2xU__5n1T7hRaLg_LkmYg8ab_UqANl_VRSxZJ3LZrFFajMOyc3-7qso_M0DKStNSfM8-ZqAo04Xh1he8Y_6X9B4Al71WgPXXyqP3evF7pwnIQnKbvd25xnhMzuMTv4l0G6AgwP9G1UMJ-CbeatGVTcwnSpBO0To6NxoxeNnpeHHiUPbk5Y2GBGV6VajctyJ3-aj4QrymoAjyo-zjWuA" nonce="6e17fdcc7bc98f6d501eebe04f2e59f3" charset="UTF-8"></script></head>
+  <body class="page">
+    <main class="content">
+      <section class="result">
+        <div class="result__video-container">
+          <video src="" controls class="result__video" poster=""></video>
+        </div>
+        <form class="search-form">
+          <fieldset class="search-form__fieldset">
+            <h2 class="search-form__fieldset-title">Город</h2>
+            <label class="search-form__label">
+              <span class="search-form__label-text visually-hidden">Город</span>
+              <input
+                type="text"
+                placeholder="Санкт Петербург, например"
+                name="city"
+                class="search-form__textfield"
+              />
+            </label>
+          </fieldset>
+          <fieldset class="search-form__fieldset">
+            <h2 class="search-form__fieldset-title">Время суток</h2>
+            <div class="search-form__checkbox-list">
+              <label class="search-form__label">
+                <input
+                  type="checkbox"
+                  name="time"
+                  value="morning"
+                  class="search-form__checkbox visually-hidden"
+                />
+                <span class="search-form__pseudo-checkbox"></span>
+                <span class="search-form__label-text">Утро</span>
+              </label>
+              <label class="search-form__label">
+                <input
+                  type="checkbox"
+                  name="time"
+                  value="afternoon"
+                  class="search-form__checkbox visually-hidden"
+                />
+                <span class="search-form__pseudo-checkbox"></span>
+                <span class="search-form__label-text">День</span>
+              </label>
+              <label class="search-form__label">
+                <input
+                  type="checkbox"
+                  name="time"
+                  value="night"
+                  class="search-form__checkbox visually-hidden"
+                />
+                <span class="search-form__pseudo-checkbox"></span>
+                <span class="search-form__label-text">Ночь</span>
+              </label>
+            </div>
+          </fieldset>
+          <button type="submit" class="button search-form__submit-button">
+            Найти
+          </button>
+        </form>
+      </section>
+      <section class="content__details">
+        <h1 class="title">
+          <span class="content__accent">По-</span><br />смотри<br />в окно
+        </h1>
+        <div class="content__list-container">
+          <ul class="content__list">
+            <ul class="content__list">
+  <!-- ЗДЕСЬ ОКАЖУТСЯ ТЕМПЛЕЙТЫ КАРТОЧЕК -->
+  
+</ul>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- ТЕМПЛЕЙТЫ -->
+
+    <template class="preloader-template">
+      <div class="preloader">
+        <div class="preloader-chasing-squares">
+          <div class="square"></div>
+          <div class="square"></div>
+          <div class="square"></div>
+          <div class="square"></div>
+        </div>
+      </div>
+    </template>
+
+    <template class="cards-list-item-template">
+      <li class="content__list-item">
+        <a href="#0" class="content__card-link">
+          <article class="content__video-card">
+            <div class="content__video-card-description-container">
+              <h2 class="content__video-card-title"></h2>
+              <p class="content__video-card-description"></p>
+            </div>
+            <img src="" alt="" class="content__video-card-thumbnail" />
+          </article>
+        </a>
+      </li>
+    </template>
+    <template class="more-button-template">
+      <button class="button more-button">Показать еще</button>
+    </template>
+
+    <template class="error-template">
+      <div class="error">
+        <h2 class="error__title">Из этого города нет видео :(</h2>
+      </div>
+    </template>
+    <script src="./scripts/script.js"></script>
+  </body>
+</html>
